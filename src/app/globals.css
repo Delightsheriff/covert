@@ -51,6 +51,7 @@
   --foreground: oklch(0.145 0 0);
   --main: #110f14;
   --sub: #434343;
+  --sub-blue: #342ee8;
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);

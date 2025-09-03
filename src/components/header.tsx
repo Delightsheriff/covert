@@ -63,10 +63,10 @@ const Header = () => {
 
           {/* Actions */}
           <div className="hidden md:flex items-center gap-6">
-            <button className="px-4 h-9 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors">
+            <button className="px-4 h-9 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors cursor-pointer">
               Log in
             </button>
-            <button className="px-4 h-9 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors">
+            <button className="px-4 h-9 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors cursor-pointer">
               Sign up
             </button>
           </div>
@@ -118,10 +118,10 @@ const Header = () => {
                 ))}
               </nav>
               <div className="mt-4 grid grid-cols-1 gap-3">
-                <button className="w-full px-4 h-10 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors">
+                <button className="w-full px-4 h-10 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors cursor-pointer">
                   Log in
                 </button>
-                <button className="w-full px-4 h-10 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors">
+                <button className="w-full px-4 h-10 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors cursor-pointer">
                   Sign up
                 </button>
               </div>
