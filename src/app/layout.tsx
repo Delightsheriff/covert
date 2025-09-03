@@ -24,6 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <link rel="preload" as="image" href="/hero.svg" />
       <body className={`font-sans ${inter.className}  antialiased`}>
         <Header />
         <main className="min-h-screen">{children}</main>

@@ -58,6 +58,7 @@ const Hero = () => {
                     width={960}
                     height={600}
                     className="w-full h-auto"
+                    priority
                   />
                 </div>
               </motion.div>
