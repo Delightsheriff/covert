@@ -1,6 +1,5 @@
 "use client";
-import React, { useEffect, useRef, useState } from "react";
-// Button import removed; using plain buttons for minimal header
+import { useEffect, useRef, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
@@ -43,7 +42,7 @@ const Header = () => {
           </Link>
 
           {/* Nav */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-8">
             {[
               "Products",
               "Pricing",
@@ -62,7 +61,7 @@ const Header = () => {
           </nav>
 
           {/* Actions */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-6">
             <button className="px-4 h-9 font-semibold rounded border border-main text-main hover:bg-main hover:text-primary-foreground transition-colors cursor-pointer">
               Log in
             </button>
@@ -74,7 +73,7 @@ const Header = () => {
           {/* Mobile menu button */}
           <button
             aria-label="Toggle menu"
-            className="md:hidden p-2 text-sub hover:text-main"
+            className="lg:hidden p-2 text-sub hover:text-main"
             onClick={() => setMobileMenuOpen((v) => !v)}
             ref={menuButtonRef}
           >
@@ -96,7 +95,7 @@ const Header = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2 }}
-            className="md:hidden border-b border-gray-100 bg-white"
+            className="lg:hidden border-b border-gray-100 bg-white"
           >
             <div className="mx-auto max-w-screen-xl px-4 sm:px-6 lg:px-8 py-4">
               <nav className="grid gap-3">
